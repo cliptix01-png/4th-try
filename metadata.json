@@ -1,0 +1,8 @@
+{
+  "name": "cliptix 4th attempt",
+  "description": "A sleek, high-impact dark-themed design agency website with black background, interactive showcases, stats counters, and booking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
